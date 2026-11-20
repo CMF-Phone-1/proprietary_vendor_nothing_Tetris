@@ -326,7 +326,6 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Tetris/proprietary/vendor/etc/wifi/nvram/wfnv_desc_data_soc70.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram/wfnv_desc_data_soc70.bin \
     vendor/nothing/Tetris/proprietary/vendor/etc/wifi/nvram/wfnv_desc_map_soc70.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram/wfnv_desc_map_soc70.bin \
     vendor/nothing/Tetris/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
-    vendor/nothing/Tetris/proprietary/vendor/etc/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
     vendor/nothing/Tetris/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/nothing/Tetris/proprietary/vendor/firmware/BT_FW.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/BT_FW.cfg \
     vendor/nothing/Tetris/proprietary/vendor/firmware/FT3519T_Conf_MultipleTest_V02.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/FT3519T_Conf_MultipleTest_V02.ini \
@@ -643,7 +642,6 @@ PRODUCT_PACKAGES += \
     libvow_ap_test_trip_nn \
     libvow_comp_test \
     libvpu \
-    libwifi-hal-mtk \
     libwifical \
     libwifinvram \
     libwifinvramdata \
