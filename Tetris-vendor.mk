@@ -401,7 +401,6 @@ PRODUCT_PACKAGES += \
     libaaa_afassistctrl \
     libaaa_gma \
     libaacvibrator \
-    libaal_key \
     libaal_sec \
     libalCFR \
     libalsautils-v33 \
