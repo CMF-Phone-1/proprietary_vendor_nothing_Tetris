@@ -355,6 +355,7 @@ PRODUCT_PACKAGES += \
     libGLES_mali \
     android.hardware.audio@7.1-impl-mediatek \
     android.hardware.gnss-impl-mediatek \
+    android.hardware.soundtrigger3-impl \
     audio.primary.mediatek \
     fingerprint.mt6878 \
     gps.default \
@@ -373,6 +374,7 @@ PRODUCT_PACKAGES += \
     sensors.dynamic_sensor_hal \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
+    vendor.mediatek.hardware.audio-impl \
     vendor.mediatek.hardware.bluetooth.audio@2.2-impl \
     vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
@@ -415,6 +417,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_night_video \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
+    libaudio_aidl_conversion_common_ndk_prebuilt \
     libaudio_param_parser-vnd \
     libaudiocompensationfilter_vendor \
     libaudiocompensationfilterc \
