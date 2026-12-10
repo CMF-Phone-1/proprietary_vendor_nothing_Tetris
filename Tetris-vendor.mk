@@ -504,8 +504,6 @@ PRODUCT_PACKAGES += \
     libhwm \
     libifcutils_mtk \
     libimagebuffer_wrapper \
-    libion_mtk \
-    libion_ulit \
     libipsec_ims_shr \
     libisetrusty \
     libjni_rater_api \
