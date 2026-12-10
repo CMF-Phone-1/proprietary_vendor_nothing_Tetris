@@ -1172,8 +1172,6 @@ PRODUCT_PACKAGES += \
     MtkGbaService \
     MtkTelephonyAssist \
     com.android.hotwordenrollment.common.util \
-    mediatek-common \
-    mediatek-framework \
     mediatek-ims-base \
     mediatek-ims-extension-plugin \
     mediatek-telephony-base \
