@@ -347,6 +347,7 @@ PRODUCT_PACKAGES += \
     APUWareApusysAidlServer \
     android.frameworks.displayservice@1.0 \
     android.hardware.audio@7.1-util-v34 \
+    android.hardware.bluetooth.audio-impl-mediatek \
     libGLES_meow \
     libMEOW_data \
     libMEOW_gift \
@@ -375,7 +376,6 @@ PRODUCT_PACKAGES += \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
     vendor.mediatek.hardware.audio-impl \
-    vendor.mediatek.hardware.bluetooth.audio@2.2-impl \
     vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
@@ -434,7 +434,7 @@ PRODUCT_PACKAGES += \
     libawinicsmartpaparse \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
-    libbluetooth_audio_session_mediatek \
+    libbluetooth_audio_session_aidl_mtk \
     libbluetooth_mtk \
     libbluetooth_mtk_pure \
     libbt-vendor \
@@ -1183,6 +1183,7 @@ PRODUCT_PACKAGES += \
     android.hardware.security.secureclock-service.trustonic.xml \
     android.hardware.security.sharedsecret-service.trustonic.xml \
     arm.mali.platform-mediatek.xml \
+    bluetooth_audio_mtk.xml \
     gnss-aosp.xml \
     gnss-mtk.xml \
     lights-mtk-default.xml \
